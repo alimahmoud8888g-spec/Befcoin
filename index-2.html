@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b09">
+<title>BefCoin | بيفكوين</title>
+<style>
+:root{--bg:#080b09;--panel:#111713;--panel2:#151e18;--green:#39f27b;--muted:#9aa89e;--line:#26352b}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;letter-spacing:.1px;background:radial-gradient(ellipse at 50% -20%,#153321 0,transparent 48%),radial-gradient(circle at 5% 40%,#10271a55,transparent 30%),var(--bg);color:#f4fff6;font-family:Tahoma,Arial,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(#39f27b12 1px,transparent 1px),linear-gradient(90deg,#39f27b12 1px,transparent 1px);background-size:38px 38px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+.ff-mark{color:#ffcf36!important;font-size:45px!important;text-shadow:0 0 12px #ff9d00;transform:scaleX(.8) rotate(45deg)} .rb-mark,.big-roblox-mark{display:inline-grid;place-items:center;background:#f4f4f4;transform:rotate(12deg);border-radius:2px}.rb-mark{width:37px;height:37px;margin:3px auto 12px}.rb-mark span,.big-roblox-mark span{width:34%;height:34%;background:#101510;display:block}.big-roblox-mark{position:absolute;width:90px;height:90px;top:22px;left:calc(50% - 45px);box-shadow:0 0 35px #fff3}.roblox-poster{background:radial-gradient(circle at 50% 35%,#35433a,#0b100d 68%)}
+.hero{max-width:950px;margin:22px auto 0;padding:0 16px;position:relative}
+.hero-banner{position:relative;overflow:hidden;min-height:230px;border:1px solid #31533c;border-radius:22px;background:linear-gradient(90deg,#07110b 0%,#07110bd9 38%,#07110b20 100%),url("https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202210/82fe305f7dbb9f25e68996f8f719e576.jpg") center 35%/cover;display:flex;align-items:center;padding:28px}
+.hero-copy{position:relative;z-index:1;max-width:430px}
+.hero-copy .eyebrow{color:var(--green);font-size:12px;letter-spacing:3px;font-weight:bold}
+.hero-copy h2{font-size:clamp(26px,5vw,42px);line-height:1.2;margin:10px 0;text-shadow:0 3px 18px #000}
+.hero-copy p{color:#d3e2d7;line-height:1.8;margin:0}
+.hero-glow{position:absolute;width:230px;height:230px;border-radius:50%;background:#39f27b20;filter:blur(40px);left:10%;top:0}
+.poster-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.poster{position:relative;min-height:145px;border-radius:17px;overflow:hidden;border:1px solid var(--line);background:#101812}
+.poster img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover;opacity:.64;transition:.3s}
+.poster:hover img{transform:scale(1.05);opacity:.82}
+.poster:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050906 0%,transparent 80%)}
+.poster-label{position:absolute;z-index:1;bottom:14px;right:16px;font-size:19px;font-weight:900;text-shadow:0 2px 8px #000}
+.poster-label small{display:block;color:var(--green);font-size:11px;margin-top:4px;letter-spacing:2px}
+
+header{padding:24px 18px 18px;text-align:center;border-bottom:1px solid var(--line)}
+.logo-wrap{position:relative;display:inline-block;padding:10px 34px 0}.logo{font-size:clamp(32px,7vw,52px);font-weight:900;letter-spacing:1px;color:var(--green);text-shadow:0 0 24px #39f27b55}
+.logo span{display:block;font-size:14px;color:#c3d4c7;letter-spacing:5px;margin-top:3px}
+.santa-hat{position:absolute;top:-9px;right:4px;font-size:32px;transform:rotate(18deg);filter:drop-shadow(0 3px 5px #000)}
+.xmas-lights{height:13px;max-width:430px;margin:10px auto 0;border-top:2px solid #53664e;position:relative;display:flex;justify-content:space-around}
+.xmas-lights i{width:9px;height:13px;border-radius:50%;display:block;margin-top:-2px;box-shadow:0 0 12px currentColor}
+.xmas-lights i:nth-child(4n+1){color:#ff4141;background:#ff4141}.xmas-lights i:nth-child(4n+2){color:#39f27b;background:#39f27b}.xmas-lights i:nth-child(4n+3){color:#ffd34d;background:#ffd34d}.xmas-lights i:nth-child(4n){color:#62c7ff;background:#62c7ff}
+.snow{position:absolute;top:0;left:8%;right:8%;height:100%;pointer-events:none;color:#fff;opacity:.8;font-size:17px;display:flex;justify-content:space-between}
+.tagline{color:var(--muted);font-size:14px;margin:13px 0 0}
+main{max-width:950px;margin:0 auto;padding:26px 16px 38px}
+h1{text-align:center;font-size:25px;margin:4px 0 8px}
+.sub{text-align:center;color:var(--muted);font-size:14px;margin:0 0 24px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.game{background:linear-gradient(145deg,#1b2c20,#0b100d);box-shadow:inset 0 1px #ffffff0c,0 10px 24px #0007;border:1px solid var(--line);border-radius:18px;padding:22px 14px;text-align:center;color:white;cursor:pointer;transition:.2s}
+.game:hover,.game.active{border-color:var(--green);box-shadow:0 0 22px #39f27b18;transform:translateY(-2px)}
+.game .icon{font-size:35px;display:block;margin-bottom:9px}
+.game strong{font-size:19px}.game small{display:block;color:var(--muted);margin-top:6px}
+.section-title{display:flex;align-items:center;gap:10px;margin:30px 0 14px}
+.section-title h2{font-size:19px;margin:0}.section-title:after{content:"";height:1px;background:var(--line);flex:1}
+.packages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.package{background:linear-gradient(155deg,#172019,#0c110e);box-shadow:0 8px 20px #0006;border:1px solid var(--line);border-radius:14px;padding:16px 10px;text-align:center;cursor:pointer;color:white;transition:.18s}
+.package:hover,.package.selected{border-color:var(--green);background:var(--panel2);box-shadow:0 0 16px #39f27b18}
+.amount{font-size:19px;font-weight:bold;direction:ltr}.unit{color:var(--muted);font-size:12px;margin-top:4px}
+.price{color:var(--green);font-size:17px;font-weight:bold;margin-top:12px}
+.order{margin-top:20px;box-shadow:0 8px 24px #39f27b30;letter-spacing:.3px;background:linear-gradient(90deg,#24c85f,#53fa8b);border:0;border-radius:12px;padding:15px;width:100%;font-size:17px;font-weight:bold;color:#061109;cursor:pointer}
+.note{font-size:12px;color:var(--muted);line-height:1.8;text-align:center;margin:12px 0 0}
+.coming{margin-top:26px;padding:18px;border:1px dashed #3a5943;border-radius:16px;text-align:center;background:#0d1510}
+.coming h3{color:var(--green);margin:0 0 12px}.soon{display:inline-block;border:1px solid var(--line);padding:8px 13px;border-radius:20px;margin:4px;color:#d6e4d9;font-size:13px}
+.contact{margin-top:20px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center}
+.contact h3{margin:0 0 8px;color:var(--green)}.contact p{color:var(--muted);font-size:14px;line-height:1.8;margin:6px 0}
+footer{text-align:center;padding:20px 12px;border-top:1px solid var(--line);color:#849389;font-size:12px;line-height:1.9}
+.hidden{display:none}
+@media(max-width:520px){header{padding-top:18px}.logo-wrap{padding-top:13px}.santa-hat{font-size:28px;right:0}.hero{margin-top:14px}.packages{grid-template-columns:repeat(2,minmax(0,1fr))}.games{gap:10px}.game{padding:18px 8px}.hero-banner{min-height:205px;padding:20px}.poster-grid{gap:9px}.poster{min-height:120px}.poster-label{font-size:16px;right:10px}}
+
+/* Christmas photo trim */
+header{position:relative;isolation:isolate;overflow:hidden;padding-top:68px!important}
+header:before{content:"";position:absolute;z-index:-1;inset:0 0 auto;height:104px;background-image:linear-gradient(180deg,#080b09aa,#080b0966),url('https://www.laval.fr/fileadmin/_processed_/c/7/csm_guirlandenoel_f19c53475c.jpeg');background-size:cover;background-position:center 45%;opacity:.98;mask-image:linear-gradient(#000 0%,#000 72%,transparent 100%)}
+header:after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:2px;background:linear-gradient(90deg,transparent,#39f27b,transparent);box-shadow:0 0 16px #39f27b}
+.logo-wrap{position:relative;display:inline-block;padding:8px 40px 0}
+.santa-hat{position:absolute;z-index:3;top:-24px;right:6px;width:43px;height:34px;transform:rotate(22deg);filter:drop-shadow(0 3px 5px #000)}
+.santa-hat:before{content:"";position:absolute;left:5px;top:1px;width:0;height:0;border-left:18px solid transparent;border-right:18px solid transparent;border-bottom:30px solid #d91f2b;transform:rotate(12deg)}
+.santa-hat:after{content:"";position:absolute;left:2px;bottom:0;width:39px;height:9px;border-radius:8px;background:#fff;box-shadow:0 0 5px #fff}
+.santa-hat{background:radial-gradient(circle at 34px 3px,#fff 0 5px,transparent 6px)}
+.hero-banner{border:1px solid #52694e;background-image:linear-gradient(90deg,#050906ed 0%,#07110bd9 43%,#07110b55 100%),url('https://www.laval.fr/fileadmin/_processed_/c/7/csm_guirlandenoel_f19c53475c.jpeg'),url("https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202210/82fe305f7dbb9f25e68996f8f719e576.jpg");background-size:cover,cover,cover;background-position:center,center,center 35%;box-shadow:0 18px 45px #0009}
+.hero-banner:before{content:"";position:absolute;inset:0;background-image:url('https://www.laval.fr/fileadmin/_processed_/c/7/csm_guirlandenoel_f19c53475c.jpeg');background-size:100% auto;background-repeat:no-repeat;background-position:top center;opacity:.35;mix-blend-mode:screen;pointer-events:none}
+main{position:relative}
+main:before,main:after{content:"";position:absolute;z-index:-1;top:10px;bottom:0;width:86px;opacity:.22;pointer-events:none;background-image:url('https://www.laval.fr/fileadmin/_processed_/c/7/csm_guirlandenoel_f19c53475c.jpeg');background-size:auto 260px;background-repeat:repeat-y}
+main:before{right:-72px;background-position:right top}
+main:after{left:-72px;background-position:left top;transform:scaleX(-1)}
+.coming,.contact,.game,.package{backdrop-filter:blur(5px)}
+
+</style>
+</head>
+<body>
+<header>
+  <div class="logo-wrap"><span class="santa-hat" aria-label="Santa hat"></span><div class="logo">BefCoin<span>بيفكوين</span></div></div>
+  <p class="tagline">شحن ألعابك… بسهولة وفي مكان واحد 🎮</p>
+</header>
+<div class="hero">
+  <div class="hero-banner">
+    <div class="hero-glow"></div>
+    <div class="hero-copy">
+      <div class="eyebrow">LEVEL UP YOUR GAME</div>
+      <h2>اشحن لعبتك.<br>عيش التحدي.</h2>
+      <p>كل اللي بتحبه في الألعاب، في مكان واحد مع BefCoin.</p>
+    </div>
+  </div>
+  <div class="poster-grid">
+    <div class="poster">
+      <img src="https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202210/82fe305f7dbb9f25e68996f8f719e576.jpg" alt="Free Fire official artwork">
+      <div class="poster-label">FREE FIRE<small>OFFICIAL ARTWORK</small></div>
+    </div>
+    <div class="poster roblox-poster">
+      <div class="big-roblox-mark"><span></span></div>
+      <div class="poster-label">ROBLOX<small>GAME WORLD</small></div>
+    </div>
+  </div>
+</div>
+<main>
+  <h1>اختار لعبتك وابدأ الشحن</h1>
+  <p class="sub">حدد اللعبة ثم اختار الباقة المناسبة لك</p>
+  <div class="games">
+    <button class="game active" id="ffBtn" onclick="showGame('ff')"><span class="icon ff-mark" aria-label="جوهرة فري فاير">💎</span><strong>Free Fire</strong><small>جواهر فري فاير</small></button>
+    <button class="game" id="rbBtn" onclick="showGame('rb')"><span class="icon rb-mark" aria-label="Roblox logo"><span></span></span><strong>Roblox</strong><small>بطاقات روبوكس</small></button>
+  </div>
+
+  <section id="ffSection">
+    <div class="section-title"><h2>باقات فري فاير 💎</h2></div>
+    <div class="packages" id="ffPackages"></div>
+  </section>
+  <section id="rbSection" class="hidden">
+    <div class="section-title"><h2>بطاقات روبلوكس 🧱</h2></div>
+    <div class="packages" id="rbPackages"></div>
+  </section>
+
+  <button class="order" onclick="placeOrder()">اطلب الباقة المحددة ←</button>
+  <p class="note">الأسعار المعروضة مبدئية، وتأكيد الطلب والتوفر يتم من خلال التواصل مع المتجر.</p>
+
+  <div class="coming">
+    <h3>قريباً على BefCoin 🚀</h3>
+    <span class="soon">PUBG MOBILE</span>
+    <span class="soon">FORTNITE</span>
+    <p class="note">وقريباً أيضاً: الدفع عن طريق فوري</p>
+  </div>
+
+  <div class="contact">
+    <h3>الدفع والتواصل 📞</h3>
+    <p>للدفع والتواصل وتوصيل المبلغ كاش، تواصل معنا.</p><p style="color:var(--green)">أسعار روبلوكس: 10 Robux بـ10 جنيه، و20 بـ22.5 جنيه، و30 بـ25 جنيه، ثم تزيد 2.5 جنيه مع كل 10 Robux إضافية.</p>
+    <p><b>رقم التواصل والدفع:</b> <a href="tel:01557267797" style="color:var(--green);font-size:20px;font-weight:bold;text-decoration:none;direction:ltr;display:inline-block">01557267797</a></p>
+    <p>خدمة الدفع عن طريق فوري قريباً.</p>
+  </div>
+</main>
+<footer>
+  جميع الحقوق محفوظة © BefCoin<br>
+  Ali Mahmoud &amp; Mohamed Ahmed
+</footer>
+<script>
+let currentGame='ff', selected=null;
+const ff=[50,100,210,310,520,625,720,850,1000];
+const rb=[10,20,50,100,200,300,400,500,600,700,800,900,1000];
+function render(id,values,unit,rate){
+ const root=document.getElementById(id);
+ root.innerHTML='';
+ values.forEach(v=>{
+  const card=document.createElement('button');
+  card.className='package';
+  const finalPrice = (currentGame === 'rb' ? (v === 10 ? 10 : 22.5 + ((v - 20) / 10) * 2.5) : (v * rate)) + 2.5;
+  card.innerHTML=`<div class="amount">${v.toLocaleString('en-US')} ${unit}</div><div class="unit">${unit==='💎'?'جوهرة':'Robux'}</div><div class="price">${finalPrice.toLocaleString('en-US')} جنيه</div>`;
+  card.onclick=()=>{
+   root.querySelectorAll('.package').forEach(x=>x.classList.remove('selected'));
+   card.classList.add('selected');selected={game:currentGame,amount:v,price:(currentGame === 'rb' ? (v === 10 ? 10 : 22.5 + ((v - 20) / 10) * 2.5) : (v*rate)) + 2.5};
+  };
+  root.appendChild(card);
+ });
+}
+function showGame(game){
+ currentGame=game;selected=null;
+ document.getElementById('ffSection').classList.toggle('hidden',game!=='ff');
+ document.getElementById('rbSection').classList.toggle('hidden',game!=='rb');
+ document.getElementById('ffBtn').classList.toggle('active',game==='ff');
+ document.getElementById('rbBtn').classList.toggle('active',game==='rb');
+ document.querySelectorAll('.package').forEach(x=>x.classList.remove('selected'));
+}
+function placeOrder(){
+ if(!selected){alert('اختار باقة الأول من فضلك.');return;}
+ const game=selected.game==='ff'?'Free Fire':'Roblox';
+ const message = `مرحباً BefCoin، أريد طلب شحن:
+اللعبة: ${game}
+الكمية: ${selected.amount}
+السعر: ${selected.price} جنيه
+رقم التواصل: 01557267797`;
+ const whatsappUrl = `https://wa.me/201557267797?text=${encodeURIComponent(message)}`;
+ window.open(whatsappUrl, '_blank', 'noopener');
+}
+render('ffPackages',ff,'💎',0.5);
+render('rbPackages',rb,'🪙',1);
+</script>
+</body>
+</html>
